@@ -141,7 +141,7 @@ http://127.0.0.1:8000/
 
 The project is deployed and available online:
 
-👉 https://travel-agent-t4ma.onrender.com/
+👉 https://travel-agent-kx5q.onrender.com/
 
 You can directly enter a travel request and test the TravelMate AI application.
 
